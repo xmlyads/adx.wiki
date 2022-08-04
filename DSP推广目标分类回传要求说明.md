@@ -15,7 +15,7 @@ string evokemonitorurl = 4;         // [APP唤醒]唤起APP成功检测地址 - 
 string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - DSP监测吊起率使用
 ```
 其中，**dplink/pkgname必传**，其余字段建议回传<br>
-按要求传递APP唤醒相关参数后，喜马拉雅可以针对DP做一系列优化以优化调起率。
+按要求传递APP唤醒相关参数后，喜马拉雅可以针对DP做一系列优化以提升调起率。
 ## APP下载要求
 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf

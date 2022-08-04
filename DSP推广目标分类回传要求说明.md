@@ -24,7 +24,7 @@ string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
 string appdesc = 6;                 // [APP下载]APP描述
 string applogo = 7;                 // [APP下载]APP logo
 string appversion = 8;              // [APP下载][下载合规五要素-必填]APP版本号
-string appsize = 9;                 // [APP下载][下载合规五要素-选填]下载包大小
+string appsize = 9;                 // [APP下载][下载合规五要素-必填]下载包大小
 string appdeveloper = 10;           // [APP下载][下载合规五要素-必填]开发者信息
 string appprivacypolicy = 11;       // [APP下载][下载合规五要素-必填]隐私协议链接
 repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要素-必填]权限列表
@@ -35,7 +35,8 @@ repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要�
 * 喜马拉雅针对APP下载链路做了一系列优化，同时可以解锁一系列提升APP下载安装成功率的新广告样式。
 
 使用喜马下载器的要求：
-* 合规元素：带"下载合规五要素-必填"的字段（appversion/appdeveloper/appprivacypolicy/apppermissions）必传
+* 合规元素：带"下载合规五要素-必填"的字段（appversion/appdeveloper/appprivacypolicy/appsize/apppermissions）必传
+* appname/appdesc/applogo 三个字段强烈建议填写，否则下载弹窗不显示APP的名称、描述、logo影响用户体验
 * 联系运营在后台配置开启喜马下载器
 ## 吊起小程序要求
 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：

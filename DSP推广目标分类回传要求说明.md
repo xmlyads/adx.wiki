@@ -1,0 +1,32 @@
+## 背景
+为了提升DSP推广转化效果，在合规的前提下，优化APP唤起/APP下载/小程序吊起的成功率，定制此协议要求。
+## 推广目标回传要求
+要求DSP在响应中回传[BidResponse.SeatBid.Bid](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L110)结构下的字段：
+```protobuf
+int32 clicktype = 12;  // 点击类型：对应BidRequest中的clicktype（ 0：默认跳转落地页；1：不能跳转；2：app唤醒；3：app下载；4：拨打电话；5：跳转小程序）
+```
+## APP唤醒要求
+要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+```protobuf
+string dplink = 1;                  // [APP唤醒]唤起APP Scheme，iOS Universal Links也填充到该字段中
+string appname = 2;                 // [APP下载][APP唤醒]APP名称
+string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
+string evokemonitorurl = 4;         // [APP唤醒]唤起APP成功检测地址 - DSP监测吊起率使用
+string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - DSP监测吊起率使用
+```
+其中，**dplink/pkgname必传**，其余字段建议回传
+## APP下载要求
+要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+```protobuf
+string appname = 2;                 // [APP下载][APP唤醒]APP名称
+string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
+string appdesc = 6;                 // [APP下载]APP描述
+string applogo = 7;                 // [APP下载]APP logo
+string appversion = 8;              // [APP下载][下载合规五要素-必填]APP版本号
+string appsize = 9;                 // [APP下载][下载合规五要素-选填]下载包大小
+string appdeveloper = 10;           // [APP下载][下载合规五要素-必填]开发者信息
+string appprivacypolicy = 11;       // [APP下载][下载合规五要素-必填]隐私协议链接
+repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要素-必填]权限列表
+```
+其中，**pkgname必传**
+## 吊起小程序要求

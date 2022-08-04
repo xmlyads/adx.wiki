@@ -44,3 +44,4 @@ string dplink = 1;                  // [APP唤醒][小程序]唤起APP Scheme/�
 string wxminiprogramid = 13;        // [小程序] 小程序ID
 ```
 其中小程序ID必传，dplink(小程序路径path）选填，不填的话会默认跳转到小程序首页。
+详细字段情况可以参照[喜马拉雅RTB协议](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto)

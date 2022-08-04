@@ -14,7 +14,8 @@ string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
 string evokemonitorurl = 4;         // [APP唤醒]唤起APP成功检测地址 - DSP监测吊起率使用
 string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - DSP监测吊起率使用
 ```
-其中，**dplink/pkgname必传**，其余字段建议回传
+其中，**dplink/pkgname必传**，其余字段建议回传<br>
+按要求传递APP唤醒相关参数后，喜马拉雅可以针对DP做一系列优化以优化调起率。
 ## APP下载要求
 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf
@@ -29,4 +30,17 @@ string appprivacypolicy = 11;       // [APP下载][下载合规五要素-必填]
 repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要素-必填]权限列表
 ```
 其中，**pkgname必传**
+### 使用喜马下载器
+喜马下载器的优势：
+* 喜马拉雅针对APP下载链路做了一系列优化，同时可以解锁一系列提升APP下载安装成功率的新广告样式。
+
+使用喜马下载器的要求：
+* 合规元素：带"下载合规五要素-必填"的字段（appversion/appdeveloper/appprivacypolicy/apppermissions）必传
+* 联系运营在后台配置开启喜马下载器
 ## 吊起小程序要求
+要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+```protobuf
+string dplink = 1;                  // [APP唤醒][小程序]唤起APP Scheme/小程序路径Path，iOS Universal Links也填充到该字段中
+string wxminiprogramid = 13;        // [小程序] 小程序ID
+```
+其中小程序ID必传，dplink(小程序路径path）选填，不填的话会默认跳转到小程序首页。

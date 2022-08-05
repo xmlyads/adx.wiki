@@ -1,5 +1,5 @@
 ## 背景
-为了提升DSP推广转化效果，在合规的前提下，优化APP唤起/APP下载/小程序吊起的成功率，定制此协议要求。
+为了提升DSP推广转化效果，在合规的前提下，优化APP唤起/APP下载/小程序调起的成功率，定制此协议要求。
 ## 推广目标回传要求
 要求DSP在响应中回传[BidResponse.SeatBid.Bid](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L110)结构下的字段：
 ```protobuf
@@ -12,8 +12,8 @@ int32 clicktype = 12;  // 点击类型：对应BidRequest中的clicktype（ 0：
 string dplink = 1;                  // [APP唤醒]唤起APP Scheme，iOS Universal Links也填充到该字段中
 string appname = 2;                 // [APP下载][APP唤醒]APP名称
 string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
-string evokemonitorurl = 4;         // [APP唤醒]唤起APP成功检测地址 - DSP监测吊起率使用
-string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - DSP监测吊起率使用
+string evokemonitorurl = 4;         // [APP唤醒]唤起APP成功检测地址 - DSP监测调起率使用
+string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - DSP监测调起率使用
 ```
 其中，**dplink/pkgname必传**，其余字段建议回传<br>
 按要求传递APP唤醒相关参数后，喜马拉雅可以针对DP做一系列优化以提升调起率。
@@ -40,7 +40,7 @@ repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要�
 * 合规元素：带"下载合规五要素-必填"的字段（appversion/appdeveloper/appprivacypolicy/appsize/apppermissions）必传
 * appname/appdesc/applogo 三个字段强烈建议填写，否则下载弹窗不显示APP的名称、描述、logo影响用户体验
 * 联系运营在后台配置开启喜马下载器
-## 吊起小程序要求
+## 调起小程序要求
 * BidResponse.SeatBid.Bid中的clicktype=5
 * 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf

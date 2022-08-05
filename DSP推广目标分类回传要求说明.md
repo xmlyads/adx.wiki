@@ -6,7 +6,8 @@
 int32 clicktype = 12;  // 点击类型：对应BidRequest中的clicktype（ 0：默认跳转落地页；1：不能跳转；2：app唤醒；3：app下载；4：拨打电话；5：跳转小程序）
 ```
 ## APP唤醒要求
-要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+* BidResponse.SeatBid.Bid中的clicktype=2
+* 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf
 string dplink = 1;                  // [APP唤醒]唤起APP Scheme，iOS Universal Links也填充到该字段中
 string appname = 2;                 // [APP下载][APP唤醒]APP名称
@@ -17,7 +18,8 @@ string evokefailmonitorurl = 5;     // [APP唤醒]唤起APP失败检测地址 - 
 其中，**dplink/pkgname必传**，其余字段建议回传<br>
 按要求传递APP唤醒相关参数后，喜马拉雅可以针对DP做一系列优化以提升调起率。
 ## APP下载要求
-要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+* BidResponse.SeatBid.Bid中的clicktype=3
+* 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf
 string appname = 2;                 // [APP下载][APP唤醒]APP名称
 string pkgname = 3;                 // [APP下载][APP唤醒]APP pkgname
@@ -39,7 +41,8 @@ repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要�
 * appname/appdesc/applogo 三个字段强烈建议填写，否则下载弹窗不显示APP的名称、描述、logo影响用户体验
 * 联系运营在后台配置开启喜马下载器
 ## 吊起小程序要求
-要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
+* * BidResponse.SeatBid.Bid中的clicktype=5
+* 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf
 string dplink = 1;                  // [APP唤醒][小程序]唤起APP Scheme/小程序路径Path，iOS Universal Links也填充到该字段中
 string wxminiprogramid = 13;        // [小程序] 小程序ID

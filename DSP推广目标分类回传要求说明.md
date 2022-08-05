@@ -41,7 +41,7 @@ repeated AppPermission apppermissions = 12;  // [APP下载][下载合规五要�
 * appname/appdesc/applogo 三个字段强烈建议填写，否则下载弹窗不显示APP的名称、描述、logo影响用户体验
 * 联系运营在后台配置开启喜马下载器
 ## 吊起小程序要求
-* * BidResponse.SeatBid.Bid中的clicktype=5
+* BidResponse.SeatBid.Bid中的clicktype=5
 * 要求DSP在响应中回传[BidResponse.SeatBid.Bid.AppInfo](https://github.com/xmlyads/adx/blob/master/rtb_proto_v2.proto#L124)结构下的字段：
 ```protobuf
 string dplink = 1;                  // [APP唤醒][小程序]唤起APP Scheme/小程序路径Path，iOS Universal Links也填充到该字段中

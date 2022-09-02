@@ -38,7 +38,7 @@ optional string downloadurl = 15;            // [APP下载]下载APP的地址
 * 喜马拉雅针对APP下载链路做了一系列优化，同时可以解锁一系列提升APP下载安装成功率的新广告样式。
 
 使用喜马下载器的要求：
-* 下载地址填充到downloadurl字段上，H5落地页填充到clickurl字段上，当ADX判断不满足下载弹窗要求（下载合规要素不全）时将会打开H5落地页。
+* 下载地址填充到downloadurl字段上，H5落地页填充到clickurl字段上，当ADX判断不满足下载弹窗要求（下载合规要素不全，或者客户端版本过低不支持下载弹窗）时将会打开H5落地页。
 * 合规元素：带"下载合规五要素-必填"的字段（appversion/appdeveloper/appprivacypolicy/appsize/apppermissionurl）必传，pkgname必传
 * appname/appdesc/applogo 三个字段强烈建议填写，否则下载弹窗不显示APP的名称、描述、logo影响用户体验
 * 联系运营在后台配置开启喜马下载器

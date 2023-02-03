@@ -781,6 +781,12 @@ retData内容详细：
     <td>极速版激励视频-竖版全屏视频</td>
     <td>包含五个key，<br>1、主视频：<br>  videoKey: videoCover<br>2、静态备胎图片：<br>  imageKey: cover<br>3、logo图片：<br>&nbsp;&nbsp;imageKey: logo<br>4、主标题： textKey: name<br>5、描述（副标题）： textKey: description</td>
 </tr>
+<tr>
+<td>播放页小黄条广告</td>
+    <td>小黄条</td>
+    <td>小黄条通用样式</td>
+    <td>包含二个key，<br>1、小黄条描述： <br>textKey: name<br>5、行动按钮：<br> textKey: description</td>
+</tr>
 </tbody>
 </table>
 

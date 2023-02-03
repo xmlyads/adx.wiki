@@ -785,7 +785,7 @@ retData内容详细：
 <td>播放页小黄条广告</td>
     <td>小黄条</td>
     <td>小黄条通用样式</td>
-    <td>包含二个key，<br>1、小黄条描述： <br>textKey: name<br>5、行动按钮：<br> textKey: description</td>
+    <td>包含二个key，<br>1、小黄条描述： <br>textKey: name<br>2、行动按钮：<br> textKey: description</td>
 </tr>
 </tbody>
 </table>

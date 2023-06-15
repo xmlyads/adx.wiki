@@ -797,7 +797,7 @@ retData内容详细：
 <td>无声贴片-静态通栏摇一摇</td>
     <td>无声贴片-静态通栏摇一摇</td>
     <td>无声贴片-静态通栏摇一摇</td>
-    <td>包含三个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
+    <td>包含二个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
 </tr>
 <tr>
 <td>无声贴片-竖版通栏摇一摇</td>

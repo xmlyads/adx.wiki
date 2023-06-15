@@ -787,6 +787,24 @@ retData内容详细：
     <td>小黄条通用样式</td>
     <td>包含二个key，<br>1、小黄条描述： <br>textKey: name<br>2、行动按钮：<br> textKey: description</td>
 </tr>
+<tr>
+<td>播放页banner广告</td>
+    <td>播放页</td>
+    <td>banner常规</td>
+    <td>包含三个key，<br>1、主图： <br>textKey: cover <br>2、主标题：<br> textKey: name <br>3、副标题：<br>  textKey: description</td>
+</tr>
+<tr>
+<td>无声贴片-静态通栏摇一摇</td>
+    <td>无声贴片-静态通栏摇一摇</td>
+    <td>无声贴片-静态通栏摇一摇</td>
+    <td>包含三个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
+</tr>
+<tr>
+<td>无声贴片-竖版通栏摇一摇</td>
+    <td>声音贴片</td>
+    <td>无声贴片-竖版通栏摇一摇</td>
+    <td>包含两个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
+</tr>
 </tbody>
 </table>
 

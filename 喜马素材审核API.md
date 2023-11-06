@@ -737,6 +737,18 @@ retData内容详细：
     <td>无声贴片-通栏撒花</td>
     <td>包含三个key，<br>1、主图片：<br>  imageKey: cover<br>2、撒花：<br> imageKey: logo<br>3、标题：<br>  textKey：name</td>
   </tr>
+<tr>
+<td>无声贴片-静态通栏摇一摇</td>
+    <td>无声贴片-静态通栏摇一摇</td>
+    <td>无声贴片-静态通栏摇一摇</td>
+    <td>包含二个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
+</tr>
+<tr>
+<td>无声贴片-竖版通栏摇一摇</td>
+    <td>声音贴片</td>
+    <td>无声贴片-竖版通栏摇一摇</td>
+    <td>包含两个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
+</tr>
   <tr>
     <td>首页信息流</td>
     <td>首页大图广告-FEED广告</td>
@@ -793,18 +805,18 @@ retData内容详细：
     <td>banner常规</td>
     <td>包含三个key，<br>1、主图： <br>textKey: cover <br>2、主标题：<br> textKey: name <br>3、副标题：<br>  textKey: description</td>
 </tr>
-<tr>
-<td>无声贴片-静态通栏摇一摇</td>
-    <td>无声贴片-静态通栏摇一摇</td>
-    <td>无声贴片-静态通栏摇一摇</td>
-    <td>包含二个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
-</tr>
-<tr>
-<td>无声贴片-竖版通栏摇一摇</td>
-    <td>声音贴片</td>
-    <td>无声贴片-竖版通栏摇一摇</td>
-    <td>包含两个key，<br>1、主图： <br>textKey: cover <br>2、标题：<br> textKey: name</td>
-</tr>
+
+<td rowspan="2">搜索页入口页信息流</td>
+    <td>搜索入口页信息流广告-视频</td>
+    <td>搜索入口页信息流广告-视频</td>
+    <td>包含三个key，<br>1、主视频：<br>&nbsp;&nbsp;videoKey: videoCover<br>2、主图片：<br>  imageKey: cover3、主标题：<br>  textKey：name</td>
+  </tr>
+  <tr>
+    <td>搜索入口页信息流广告-图片</td>
+    <td>搜索入口页信息流广告-图片</td>
+    <td>包含两个key，<br>1、图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey：name</td>
+  </tr>
+
 </tbody>
 </table>
 

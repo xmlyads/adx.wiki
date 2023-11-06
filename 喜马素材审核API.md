@@ -809,12 +809,34 @@ retData内容详细：
 <td rowspan="2">搜索页入口页信息流</td>
     <td>搜索入口页信息流广告-视频</td>
     <td>搜索入口页信息流广告-视频</td>
-    <td>包含三个key，<br>1、主视频：<br>&nbsp;&nbsp;videoKey: videoCover<br>2、主图片：<br>  imageKey: cover3、主标题：<br>  textKey：name</td>
+    <td>包含三个key，<br>1、主视频：<br>videoKey: videoCover<br>2、主图片：<br>  imageKey: cover<br>3、主标题：<br>  textKey：name</td>
   </tr>
   <tr>
     <td>搜索入口页信息流广告-图片</td>
     <td>搜索入口页信息流广告-图片</td>
     <td>包含两个key，<br>1、图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey：name</td>
+  </tr>
+
+<td rowspan="2">我的页信息流</td>
+    <td>我的页信息流-banner图片</td>
+    <td>我的页信息流-banner图片</td>
+    <td>包含两个key，<br>1、图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey：name</td>
+  </tr>
+  <tr>
+    <td>我的页信息流-banner视频</td>
+    <td>我的页信息流-banner视频</td>
+    <td>包含三个key，<br>1、主视频：<br>videoKey: videoCover<br>2、主图片：<br>  imageKey: cover<br>3、主标题：<br>  textKey：name</td>
+  </tr>
+
+<td rowspan="2">下载专辑详情页信息流</td>
+    <td>下载专辑详情页信息流-图片</td>
+    <td>下载专辑详情页信息流-图片</td>
+    <td>包含两个key，<br>1、图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey：name</td>
+  </tr>
+  <tr>
+    <td>下载专辑详情页信息流-视频</td>
+    <td>下载专辑详情页信息流-视频</td>
+    <td>包含三个key，<br>1、主视频：<br>videoKey: videoCover<br>2、主图片：<br>  imageKey: cover<br>3、主标题：<br>  textKey：name</td>
   </tr>
 
 </tbody>

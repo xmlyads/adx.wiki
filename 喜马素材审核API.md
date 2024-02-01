@@ -838,6 +838,27 @@ retData内容详细：
     <td>下载专辑详情页信息流-视频</td>
     <td>包含三个key，<br>1、主视频：<br>videoKey: videoCover<br>2、主图片：<br>  imageKey: cover<br>3、主标题：<br>  textKey：name</td>
   </tr>
+<td rowspan="4">激励视频</td>
+    <td>激励视频竖版</td>
+    <td>激励视频竖版</td>
+    <td>包含五个key，<br>1、主视频：<br>  videoKey: videoUrl<br>2、主图片：<br>  imageKey: cover<br>3、角标：<br>  imageKey：iconUrl<br>4、主标题：<br>  textKey: name<br>5、副标题：<br>  textKey: description</td>
+  </tr>
+  <tr>
+    <td>激励视频横版</td>
+    <td>激励视频横版</td>
+    <td>包含五个key，<br>1、主视频：<br>  videoKey: videoUrl<br>2、主图片：<br>  imageKey: cover<br>3、角标：<br>  imageKey：iconUrl<br>4、主标题：<br>  textKey: name<br>5、副标题：<br>  textKey: description</td>
+  </tr>
+ <tr>
+    <td>激励广告竖版图片-点击</td>
+    <td>激励广告竖版图片-点击</td>
+    <td>包含四个key，<br>1、图片：<br>  imageKey: cover<br>2、角标：<br>  imageKey：iconUrl<br>3、主标题：<br>  textKey: name<br>4、副标题：<br>  textKey: description</td>
+  </tr>
+ <tr>
+    <td>激励广告横版图片-点击</td>
+    <td>激励广告横版图片-点击</td>
+    <td>包含四个key，<br>1、图片：<br>  imageKey: cover<br>2、角标：<br>  imageKey：iconUrl<br>3、主标题：<br>  textKey: name<br>4、副标题：<br>  textKey: description</td>
+  </tr>
+
 
 </tbody>
 </table>

@@ -858,7 +858,12 @@ retData内容详细：
     <td>激励广告横版图片-点击</td>
     <td>包含四个key，<br>1、图片：<br>  imageKey: cover<br>2、角标：<br>  imageKey：iconUrl<br>3、主标题：<br>  textKey: name<br>4、副标题：<br>  textKey: description</td>
   </tr>
-
+  <tr>
+    <td>首页中插大图</td>
+    <td>首页大图广告-FEED广告</td>
+    <td>首页大图广告-FEED广告</td>
+    <td>包含三个key，<br>1、主图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey: name<br>3、副标题：<br>&nbsp;&nbsp;textKey: description</td>
+  </tr>
 
 </tbody>
 </table>

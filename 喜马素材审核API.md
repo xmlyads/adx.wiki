@@ -772,9 +772,19 @@ retData内容详细：
     <td>包含两个key，<br>1、主图片：<br>  imageKey: cover<br>2、主标题：<br>  textKey: name</td>
   </tr>
   <tr>
-    <td rowspan="2">播放页评论广告位</td>
+    <td rowspan="4">播放页评论广告位</td>
     <td>评论广告位静态</td>
     <td>评论广告位静态</td>
+    <td>包含五个key，<br>1、主图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
+  </tr>
+<tr>
+    <td>评论信息流原生横版图片</td>
+    <td>评论信息流原生横版图片</td>
+    <td>包含五个key，<br>1、主图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
+  </tr>
+<tr>
+    <td>评论信息流原生竖版图片</td>
+    <td>评论信息流原生竖版图片</td>
     <td>包含五个key，<br>1、主图片：<br>  imageKey: cover<br>2、广告主头像：<br>  imageKey: providerAvatar<br>3、主标题：<br>  textKey：name<br>4、副标题：<br>  textKey: description<br>5、广告主名称：<br>  textKey: providerName</td>
   </tr>
   <tr>
